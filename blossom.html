@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="blossom.css">
+    
+</head>
+<body>
+    <body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">
+           <img src="logo.jpg" alt="BlossomBud Boutique Logo" />
+        </div>
+
+        <div>
+          <h1>BlossomBud Boutique</h1>
+          <div class="muted">Handmade bracelets & scrunchies</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#collections">Collections</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="cta" href="#shop">Shop</a>
+      </nav>
+    </header>
+
+    <section class="hero" aria-label="Intro">
+      <div class="hero-text">
+        <div class="eyebrow">New — Summer Drop</div>
+        <h2>Pretty bracelets & dreamy scrunchies made for your everyday bloom</h2>
+        <p>Limited small-batch accessories with soft colors, premium elastic and quality beads. Perfect for gifting or adding that finishing touch to your outfit.</p>
+        <a class="shop-btn" href="#collections">Shop the collection</a>
+      </div>
+      <div class="hero-art">
+        <!-- placeholder image, swap later -->
+        <img src="https://images.unsplash.com/photo-1520975913817-4b9a2f8aa09b?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=0" alt="bracelet and scrunchie"> 
+      </div>
+    </section>
+
+    <section id="collections">
+      <div class="controls">
+        <input id="search" class="search" placeholder="Search bracelets or scrunchies..." />
+        <select id="category" class="select">
+          <option value="all">All</option>
+          <option value="bracelet">Bracelets</option>
+          <option value="scrunchie">Scrunchies</option>
+        </select>
+        <select id="sort" class="select">
+          <option value="featured">Featured</option>
+          <option value="price-asc">Price: Low → High</option>
+          <option value="price-desc">Price: High → Low</option>
+        </select>
+      </div>
+
+      <div id="grid" class="grid" aria-live="polite">
+        <!-- Product cards inserted by JS -->
+      </div>
+    </section>
+
+    <!-- Product modal -->
+    <div id="modalBackdrop" class="modal-backdrop" role="dialog" aria-hidden="true">
+      <div class="modal" role="document">
+        <button id="closeModal" style="float:right;border:none;background:none;font-size:18px;cursor:pointer">✕</button>
+        <div id="modalContent"></div>
+      </div>
+    </div>
+
+    <footer>
+      <div>
+        <strong>BlossomBud Boutique</strong>
+        <div class="muted">Made with love • Small-batch accessories</div>
+      </div>
+      <div class="socials">
+        <a href="https://www.instagram.com/blossombudboutique?igsh=MTdwdWxva2d2MWhqNQ==">Instagram</a>
+        <a href="https://www.youtube.com/@MaytreyeeSaikia">YouTube</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </footer>
+<script src="blossom.js"></script>
+  </div>
+</body>
+</html>
